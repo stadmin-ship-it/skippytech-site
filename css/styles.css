@@ -1,17 +1,21 @@
-/* Skippy Tech LLC — palette via CSS variables (easy to rebrand) */
+/* Skippy Tech LLC — palette sampled from brand logo (easy to rebrand) */
 :root {
-  --color-bg: #f3f5f2;
-  --color-bg-soft: #e8ece7;
-  --color-surface: #fbfcfb;
-  --color-ink: #1c221e;
-  --color-ink-muted: #5c675f;
-  --color-accent: #345c4f;
-  --color-accent-hover: #27463c;
-  --color-accent-soft: #d7e5df;
-  --color-border: #cfd6d0;
-  --color-footer-bg: #1c221e;
-  --color-footer-ink: #e8ece7;
-  --color-footer-muted: #a8b3ac;
+  --color-navy: #00255c;
+  --color-blue: #0084ff;
+  --color-bg: #f3f6fb;
+  --color-bg-soft: #e6eef8;
+  --color-surface: #ffffff;
+  --color-ink: #0a1628;
+  --color-ink-muted: #4a5a70;
+  /* Navy for text links/buttons (AA contrast on white); bright blue for brand accents */
+  --color-accent: #00255c;
+  --color-accent-hover: #001a42;
+  --color-accent-bright: #0084ff;
+  --color-accent-soft: #dcebff;
+  --color-border: #c5d0e0;
+  --color-footer-bg: #00255c;
+  --color-footer-ink: #e8eef8;
+  --color-footer-muted: #9db0c9;
   --font-display: "Fraunces", "Iowan Old Style", "Palatino Linotype", Palatino, serif;
   --font-body: "Source Sans 3", "Source Sans Pro", "Segoe UI", sans-serif;
   --space-xs: 0.5rem;
@@ -134,9 +138,10 @@ button:focus-visible,
 }
 
 .brandMark__icon {
-  width: 2rem;
-  height: 2rem;
+  width: 2.25rem;
+  height: 2.25rem;
   flex-shrink: 0;
+  object-fit: contain;
 }
 
 .siteNav {
@@ -205,7 +210,7 @@ main {
   border-radius: 42% 58% 55% 45%;
   background:
     radial-gradient(circle at 35% 35%, color-mix(in srgb, var(--color-accent-soft) 90%, white), transparent 68%),
-    color-mix(in srgb, var(--color-accent) 18%, transparent);
+    color-mix(in srgb, var(--color-accent-bright) 22%, transparent);
   animation: floatShape 16s ease-in-out infinite alternate;
 }
 
@@ -283,12 +288,12 @@ main {
 
 .button--primary {
   background: var(--color-accent);
-  color: #f7faf8;
+  color: #ffffff;
 }
 
 .button--primary:hover {
   background: var(--color-accent-hover);
-  color: #f7faf8;
+  color: #ffffff;
 }
 
 .button--secondary {
@@ -324,9 +329,14 @@ main {
   max-width: 38rem;
 }
 
+.productGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: var(--space-md);
+}
+
 .productCard {
   display: block;
-  max-width: 34rem;
   padding: var(--space-lg);
   background: var(--color-surface);
   border: 1px solid var(--color-border);
@@ -355,7 +365,7 @@ main {
   font-size: 0.82rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--color-accent);
+  color: var(--color-accent-bright);
   font-weight: 650;
 }
 
@@ -388,13 +398,40 @@ main {
   padding: var(--space-xl) 0 var(--space-lg);
 }
 
+.productWordmark {
+  margin: 0 0 var(--space-xs);
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 6vw, 3.6rem);
+  font-weight: 650;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  color: var(--color-ink);
+}
+
+.productAttribution {
+  margin: 0 0 var(--space-md);
+  font-size: 0.95rem;
+  color: var(--color-ink-muted);
+}
+
+.productAttribution a {
+  color: var(--color-ink-muted);
+  text-decoration: none;
+  border-bottom: 1px solid color-mix(in srgb, var(--color-border) 80%, transparent);
+}
+
+.productAttribution a:hover {
+  color: var(--color-accent);
+  border-bottom-color: color-mix(in srgb, var(--color-accent) 40%, transparent);
+}
+
 .pageHero__title {
   margin: 0 0 var(--space-sm);
   font-family: var(--font-display);
-  font-size: clamp(2.1rem, 5vw, 3.2rem);
-  font-weight: 650;
-  letter-spacing: -0.03em;
-  line-height: 1.1;
+  font-size: clamp(1.45rem, 3vw, 1.9rem);
+  font-weight: 550;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
 }
 
 .pageHero__lead {
@@ -423,12 +460,12 @@ main {
   border-style: solid;
   border-color: var(--color-accent);
   background: var(--color-accent);
-  color: #f7faf8;
+  color: #ffffff;
 }
 
 .appStoreBadge--live:hover {
   background: var(--color-accent-hover);
-  color: #f7faf8;
+  color: #ffffff;
 }
 
 .featureList {
