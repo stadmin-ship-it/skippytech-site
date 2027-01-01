@@ -27,7 +27,14 @@ python3 -m http.server 8080
 
 3. Visit `http://localhost:8080/`.
 
-Brand colors and fonts live in CSS variables at the top of `css/styles.css`. Favicon / mark: `assets/favicon.svg`.
+Brand colors live in CSS variables at the top of `css/styles.css` (navy `#00255C`, bright blue `#0084FF`, sampled from the logo). Brand files:
+
+| Asset | Path |
+| --- | --- |
+| Full logo | `assets/brand/logoFull.png` (+ `logoFullTransparent.png`) |
+| ST mark only | `assets/brand/logoMark.png` (+ `logoMarkTransparent.png`) |
+| Favicon | `assets/favicon.ico`, `assets/favicon-32.png`, `assets/apple-touch-icon.png` |
+| Open Graph | `assets/og-image.png` (1200×630) |
 
 ### Shopify App Store CTA
 
