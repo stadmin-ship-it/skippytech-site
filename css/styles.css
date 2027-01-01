@@ -1,19 +1,19 @@
 /* Skippy Tech LLC — palette sampled from brand logo (easy to rebrand) */
 :root {
-  --color-navy: #00255c;
-  --color-blue: #0084ff;
+  --color-navy: #011b4c;
+  --color-blue: #006fff;
   --color-bg: #f3f6fb;
   --color-bg-soft: #e6eef8;
   --color-surface: #ffffff;
   --color-ink: #0a1628;
   --color-ink-muted: #4a5a70;
   /* Navy for text links/buttons (AA contrast on white); bright blue for brand accents */
-  --color-accent: #00255c;
-  --color-accent-hover: #001a42;
-  --color-accent-bright: #0084ff;
+  --color-accent: #011b4c;
+  --color-accent-hover: #001133;
+  --color-accent-bright: #006fff;
   --color-accent-soft: #dcebff;
   --color-border: #c5d0e0;
-  --color-footer-bg: #00255c;
+  --color-footer-bg: #011b4c;
   --color-footer-ink: #e8eef8;
   --color-footer-muted: #9db0c9;
   --font-display: "Fraunces", "Iowan Old Style", "Palatino Linotype", Palatino, serif;

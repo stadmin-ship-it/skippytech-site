@@ -27,7 +27,7 @@ python3 -m http.server 8080
 
 3. Visit `http://localhost:8080/`.
 
-Brand colors live in CSS variables at the top of `css/styles.css` (navy `#00255C`, bright blue `#0084FF`, sampled from the logo). Brand files:
+Brand colors live in CSS variables at the top of `css/styles.css` (navy `#011B4C`, bright blue `#006FFF`, sampled from the official logo). Brand files:
 
 | Asset | Path |
 | --- | --- |
