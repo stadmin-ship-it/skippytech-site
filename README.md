@@ -1,6 +1,6 @@
 # Skippy Tech LLC website
 
-Public marketing site for [Skippy Tech LLC](https://skippytech.ai), a small software company building tools for Shopify merchants.
+Public marketing site for [Skippy Tech LLC](https://skippytech.ai), which builds and operates focused software products across multiple domains. Pinpoint Search is one Shopify-focused product in that portfolio.
 
 This repository is static HTML and CSS only (no build step, no secrets). It is intended for **GitHub Pages** with the custom domain `skippytech.ai`.
 

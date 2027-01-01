@@ -329,9 +329,14 @@ main {
   max-width: 38rem;
 }
 
+.productGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: var(--space-md);
+}
+
 .productCard {
   display: block;
-  max-width: 34rem;
   padding: var(--space-lg);
   background: var(--color-surface);
   border: 1px solid var(--color-border);
@@ -393,13 +398,40 @@ main {
   padding: var(--space-xl) 0 var(--space-lg);
 }
 
+.productWordmark {
+  margin: 0 0 var(--space-xs);
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 6vw, 3.6rem);
+  font-weight: 650;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  color: var(--color-ink);
+}
+
+.productAttribution {
+  margin: 0 0 var(--space-md);
+  font-size: 0.95rem;
+  color: var(--color-ink-muted);
+}
+
+.productAttribution a {
+  color: var(--color-ink-muted);
+  text-decoration: none;
+  border-bottom: 1px solid color-mix(in srgb, var(--color-border) 80%, transparent);
+}
+
+.productAttribution a:hover {
+  color: var(--color-accent);
+  border-bottom-color: color-mix(in srgb, var(--color-accent) 40%, transparent);
+}
+
 .pageHero__title {
   margin: 0 0 var(--space-sm);
   font-family: var(--font-display);
-  font-size: clamp(2.1rem, 5vw, 3.2rem);
-  font-weight: 650;
-  letter-spacing: -0.03em;
-  line-height: 1.1;
+  font-size: clamp(1.45rem, 3vw, 1.9rem);
+  font-weight: 550;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
 }
 
 .pageHero__lead {
